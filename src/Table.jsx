@@ -65,7 +65,8 @@ function Table() {
 
   return (
     <div className="crud-container">
-      <h2 className="crud-title">👥 User Management</h2>
+      <h2 className="crud-title">User Management</h2>
+      <p className="crud-subtitle">Add, edit and remove users from the list below.</p>
 
       {/* Form */}
       <div className="crud-form">
@@ -114,14 +115,12 @@ function Table() {
           </thead>
           <tbody>
             {users.length === 0 ? (
-              <tr>
-                <td colSpan="5" style={{ textAlign: "center", color: "#999" }}>
-                  No users found.
-                </td>
+              <tr className="empty-row">
+                <td colSpan="5">No users found.</td>
               </tr>
             ) : (
               users.map((user, index) => (
-                <tr key={user.id} className={editId === user.id ? "row-editing" : ""}>
+                <tr key={user.id} className={editId === user.id ? "row-editing" : ""}  style={{}}>
                   <td>{index + 1}</td>
                   <td>{user.name}</td>
                   <td>{user.email}</td>

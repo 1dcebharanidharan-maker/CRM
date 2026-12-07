@@ -14,7 +14,7 @@ function About() {
     <div className="about-page">
       {/* Hero */}
       <div className="about-hero">
-        <h1>🛍️ Sri Fashion Store</h1>
+        <h1>Sri Fashion Store 🛍️</h1>
         <p>Your one-stop destination for trendy and affordable fashion</p>
         <div className="about-badges">
           <span>🚚 Free Delivery</span>

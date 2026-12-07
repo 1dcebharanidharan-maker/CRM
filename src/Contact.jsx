@@ -14,7 +14,7 @@ function Contact() {
     <div className="contact-page">
       {/* Hero */}
       <div className="food-hero">
-        <h1>🍔 Sri Food Restaurant</h1>
+        <h1>Sri Food Restaurant 🍔</h1>
         <p>Delicious food delivered to your door — fast, fresh & affordable</p>
         <div className="food-info">
           <span>⏱ 30 min delivery</span>

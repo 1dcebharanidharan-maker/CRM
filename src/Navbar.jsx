@@ -4,7 +4,9 @@ import "./Navbar.css";
 function Navbar() {
   return (
     <nav className="navbar">
-      <div className="navbar-brand">🛍️ MyApp</div>
+      <div className="navbar-brand">
+        ✦ MyApp <span className="brand-dot"></span>
+      </div>
       <ul className="navbar-links">
         <li>
           <NavLink to="/" end className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
@@ -13,12 +15,12 @@ function Navbar() {
         </li>
         <li>
           <NavLink to="/about" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
-            About
+            Shop
           </NavLink>
         </li>
         <li>
           <NavLink to="/contact" className={({ isActive }) => isActive ? "nav-link active" : "nav-link"}>
-            Contact
+            Restaurant
           </NavLink>
         </li>
       </ul>
